@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Energy and force tools</title>
+  <desc id="desc">Spring, hanging mass, ramp, and measurement equipment for force and energy experiments.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0fdf4"/>
+      <stop offset=".55" stop-color="#dcfce7"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#14532d" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <rect x="96" y="456" width="708" height="58" rx="22" fill="#fff" opacity=".85"/>
+  <g filter="url(#shadow)">
+    <path d="M170 422 596 218l34 72-426 204c-25 12-55 1-66-24-10-22 7-37 32-48Z" fill="#ffffff" stroke="#16a34a" stroke-width="10"/>
+    <rect x="608" y="148" width="72" height="250" rx="30" fill="#ffffff" stroke="#334155" stroke-width="10"/>
+    <path d="M644 152c-36 20 36 40 0 60s36 40 0 60 36 40 0 60 36 40 0 60" fill="none" stroke="#2563eb" stroke-width="10" stroke-linecap="round"/>
+    <rect x="580" y="398" width="128" height="76" rx="18" fill="#f97316" stroke="#c2410c" stroke-width="10"/>
+    <circle cx="230" cy="418" r="42" fill="#38bdf8" stroke="#0369a1" stroke-width="10"/>
+  </g>
+  <path d="M154 196h214" stroke="#475569" stroke-width="12" stroke-linecap="round"/>
+  <path d="M180 196v42M230 196v42M280 196v42M330 196v42" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+</svg>
